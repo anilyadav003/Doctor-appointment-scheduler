@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. B. M. Hegde",
+    "specialty": "Pediatrics",
+    "experience": 12,
+    "rating": 4.8,
+    "hospital": "City General Hospital"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Shashikanth Sharma",
+    "specialty": "Cardiology",
+    "experience": 18,
+    "rating": 4.9,
+    "hospital": "Central Heart Institute"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Devi Shetty",
+    "specialty": "Dermatology",
+    "experience": 7,
+    "rating": 4.5,
+    "hospital": "Global Hospital"
+  },
+  {
+    "id": 4,
+    "name": "Dr. VenuGopal",
+    "specialty": "Neurology",
+    "experience": 25,
+    "rating": 4.7,
+    "hospital": "City General Hospital"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Prathap Reddy",
+    "specialty": "Pediatrics",
+    "experience": 9,
+    "rating": 4.6,
+    "hospital": "Children's Health Center"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Ramakantha Panda",
+    "specialty": "Orthopedics",
+    "experience": 15,
+    "rating": 4.9,
+    "hospital": "Central Heart Institute"
+  },
+  {
+    "id": 7,
+    "name": "Dr. C Misra",
+    "specialty": "Cardiology",
+    "experience": 10,
+    "rating": 4.5,
+    "hospital": "City General Hospital"
+  },
+  {
+    "id": 8,
+    "name": "Dr. G. V. Prasad",
+    "specialty": "Neurology",
+    "experience": 8,
+    "rating": 4.2,
+    "hospital": "Global Hospital"
+  },
+  {
+    "id": 9,
+    "name": "Dr. Ashok Seth",
+    "specialty": "Dermatology",
+    "experience": 22,
+    "rating": 5.0,
+    "hospital": "City General Hospital"
+  },
+  {
+    "id": 10,
+    "name": "Dr. Lalith Kishore",
+    "specialty": "General Practice",
+    "experience": 5,
+    "rating": 4.1,
+    "hospital": "Global Hospital"
+  },
+  {
+    "id": 11,
+    "name": "Dr. Subhash Gupta",
+    "specialty": "Oncology",
+    "experience": 20,
+    "rating": 4.8,
+    "hospital": "City General Hospital"
+  },
+  {
+    "id": 12,
+    "name": "Dr. Shirish Hastak",
+    "specialty": "Orthopedics",
+    "experience": 6,
+    "rating": 4.3,
+    "hospital": "Children's Health Center"
+  },
+  {
+    "id": 13,
+    "name": "Dr. Sanjay Kulkarni",
+    "specialty": "Gastroenterology",
+    "experience": 14,
+    "rating": 4.6,
+    "hospital": "Central Heart Institute"
+  },
+  {
+    "id": 14,
+    "name": "Dr. Akash Agarwal",
+    "specialty": "Pediatrics",
+    "experience": 30,
+    "rating": 5.0,
+    "hospital": "Children's Health Center"
+  },
+  {
+    "id": 15,
+    "name": "Dr. Subhash Chella",
+    "specialty": "General Practice",
+    "experience": 11,
+    "rating": 4.4,
+    "hospital": "Global Hospital"
+  },
+  {
+    "id": 16,
+    "name": "Dr. Obul Reddy",
+    "specialty": "Cardiology",
+    "experience": 19,
+    "rating": 4.9,
+    "hospital": "Central Heart Institute"
+  },
+  {
+    "id": 17,
+    "name": "Dr. Mahesh Vitta",
+    "specialty": "Neurology",
+    "experience": 16,
+    "rating": 4.7,
+    "hospital": "City General Hospital"
+  },
+  {
+    "id": 18,
+    "name": "Dr. Tarak Rao",
+    "specialty": "Oncology",
+    "experience": 28,
+    "rating": 4.9,
+    "hospital": "Central Heart Institute"
+  },
+  {
+    "id": 19,
+    "name": "Dr. Naga Prabhu",
+    "specialty": "Gastroenterology",
+    "experience": 9,
+    "rating": 4.0,
+    "hospital": "Global Hospital"
+  },
+  {
+    "id": 20,
+    "name": "Dr. Mittal Swamy",
+    "specialty": "Dermatology",
+    "experience": 4,
+    "rating": 4.1,
+    "hospital": "City General Hospital"
+  }
+]
